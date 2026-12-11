@@ -46,7 +46,7 @@ export const validateFields = (payload: any) => {
     const due_date = field === "due_date" && payload[field];
     const regex = /^[A-Za-z0-9 !#()_-]+$/;
     const isPastDate = dayjs(due_date).isBefore(dayjs(), 'day');
-    const TITLE_MAX_LENGTH = 100;
+    const TITLE_MAX_LENGTH = 150;
     const DESC_MAX_LENGTH = 300;
 
     if(field === "password"){
